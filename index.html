@@ -10,26 +10,36 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="nav-inner">
 <a class="brand" href="#"><span class="mark">i<span>.</span></span>istsheezy<span class="dot">.</span></a>
-<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#systems">Engineering</a><a href="#about">About</a><a class="navcta" href="#showreel">Showreel <span>↗</span></a></nav>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#systems">Engineering</a><a href="#about">About</a><a class="navcta" href="#showreel">Systems preview <span>↗</span></a></nav>
 </div></header>
 <main id="main">
 <section class="hero wrap">
 <div class="hero-copy"><div class="eyebrow"><span class="signal"></span> GAME DEVELOPMENT / PORTFOLIO</div>
 <h1>Playful by design.<br><span>Precise by code.</span></h1>
 <p class="lead">I build Unity games where responsive controls, thoughtful systems and satisfying feedback come together.</p>
-<div class="actions"><a class="button primary" href="#showreel"><span>▶</span> Watch showreel</a><a class="button outline" href="#work">Explore projects <span>↓</span></a></div>
-<div class="hero-meta"><span>UNITY</span><span>C#</span><span>MOBILE GAMES</span><span>2D + 3D</span></div></div>
-<div class="hero-visual" aria-label="Tool Match gameplay and Stack Ball 3D concept artwork">
+<div class="actions"><a class="button primary" href="#showreel"><span>⌘</span> Explore systems</a><a class="button outline" href="#work">Explore projects <span>↓</span></a></div>
+<div class="hero-terminal"><span class="term-led"></span><span><code>GameDev&gt; </code><span id="term-phrase">Build responsive systems.</span><i aria-hidden="true"></i></span></div><div class="hero-meta"><span>UNITY</span><span>C#</span><span>MOBILE GAMES</span><span>2D + 3D</span></div></div>
+<div class="hero-visual" aria-label="Concept art for Tool Match and Stack Ball 3D">
 <div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="stage-note">FIG. 01 / SELECTED WORK</div>
-<figure class="device device-one"><img src="assets/tool-play.webp" alt="Tool Match's tile grid during gameplay"><figcaption>TOOL MATCH / GAMEPLAY</figcaption></figure>
+<figure class="device device-one"><img src="assets/tool-world-concept.webp" alt="Tool Match world map concept art"><figcaption>TOOL MATCH / UI CONCEPT</figcaption></figure>
 <figure class="device device-two"><img src="assets/stick-menu.webp" alt="Stack Ball 3D sunset menu concept"><figcaption>STACK BALL 3D / ART CONCEPT</figcaption></figure>
 <div class="visual-tag">01 <span> / </span> 02</div></div>
 </section>
 <section class="strip"><div class="wrap strip-inner"><span>01 / SELECTED PROJECTS</span><span>GAMEPLAY · SYSTEMS · MOTION · UX</span><span>2026 PORTFOLIO</span></div></section>
 <section id="showreel" class="section wrap">
-<div class="section-heading"><div><div class="eyebrow">01 / IN MOTION</div><h2>Showreel<span>.</span></h2></div><p>Two games. One focus: gameplay that feels good.</p></div>
-<div class="reel"><video id="showreel-video" controls preload="none" playsinline poster="assets/showreel-poster.webp" aria-label="Game developer portfolio showreel" src="assets/showreel.mp4">Your browser does not support video playback.</video><div class="reel-info"><span><span class="signal"></span> PORTFOLIO SHOWCASE</span><span>GAMEPLAY / UI / C# / SOUND DESIGN</span></div></div>
-<p class="note">Gameplay excerpts include earlier builds; concept artwork and illustrative code are labeled in the reel. The showreel is not a claim of device certification.</p>
+<div class="section-heading"><div><div class="eyebrow">01 / SYSTEMS IN MOTION</div><h2>Ideas made interactive<span>.</span></h2></div><p>Every small input is part of a larger feedback loop.</p></div>
+<div class="reel motion-reel" id="feature-visualization">
+<div class="reel-info"><span><span class="signal"></span> INTERACTIVE WEB VISUALIZATION</span><span>INPUT / LOGIC / FEEDBACK</span></div>
+<div class="motion-stage"><div class="motion-panel">
+<div class="motion-num">01 / PUZZLE</div><h3>Connect.</h3><p>Validate a path.<br>Reward a precise match.</p>
+<div class="motion-board" aria-hidden="true"><div class="mb-tile tile-a">◆</div><div class="mb-tile tile-b">◆</div><i class="mb-path path-a"></i><i class="mb-path path-b"></i><i class="mb-path path-c"></i><span class="mb-spark">✧</span><div class="mb-tile mb-obstacle"></div><div class="mb-tile mb-other">●</div></div>
+<div class="motion-state"><span class="signal"></span> VALID ROUTE / ≤ 2 TURNS</div></div>
+<div class="motion-panel smash-panel"><div class="motion-num">02 / ARCADE</div><h3>React.</h3><p>Hold to smash.<br>Release before hazards.</p>
+<div class="motion-tower" aria-hidden="true"><span class="motion-ball"></span><i style="--slice:#43cacc"></i><i style="--slice:#fa7585"></i><i style="--slice:#ffce65"></i><i style="--slice:#232b3a"></i><i style="--slice:#63a9ff"></i><span class="motion-pulse"></span></div>
+<div class="motion-state"><span class="signal"></span> HOLD / RELEASE / FEVER</div></div></div>
+<div class="reel-info"><span>WEB MECHANICS SKETCH · NOT AN IN-GAME CAPTURE</span><button id="motion-toggle" type="button" aria-pressed="false">Pause animation</button></div></div>
+<p class="note">Fresh gameplay showcase coming with the latest build recordings. This animated preview explains the mechanics rather than presenting synthetic or outdated footage as live gameplay.</p>
+<!-- Replace this visualization with a video element referencing assets/showreel.mp4 when verified latest footage is available. -->
 </section>
 <section id="work" class="section wrap">
 <div class="section-heading"><div><div class="eyebrow">02 / SELECTED WORK</div><h2>Two worlds.<br>Two kinds of play<span>.</span></h2></div><p>From a tactile 2D puzzle game to a timing-based 3D arcade experience.</p></div>
@@ -38,25 +48,25 @@
 <div class="project-index">01 / 2D PUZZLE</div><h3>Tool Match</h3><div class="tags"><span>UNITY</span><span>C#</span><span>2D</span><span>ANDROID</span></div>
 <p>Connect identical tools in a clear path with no more than two turns. Fixed-size tiles keep the board readable as new tiles arrive through refills, creating a deeper puzzle without shrinking the touch targets.</p>
 <ul><li><b>01</b> Path-based matching and clear neon feedback</li><li><b>02</b> Finite pipe refills, blockers and ice layers</li><li><b>03</b> Pixel-art reveals, collectible pets and level map</li></ul>
-<a class="textlink" href="assets/toolmatch.mp4" download>Download gameplay excerpt <span>↗</span></a>
+<a class="textlink system-link" href="#systems" data-system="match">Try the pathfinding sketch <span>↗</span></a>
 </div>
 <div class="project-media tool-media"><div class="media-grid">
-<figure><img src="assets/tool-play.webp" alt="Matching tools connected by a neon route"><figcaption>Gameplay</figcaption></figure>
-<figure><img src="assets/tool-pets.webp" alt="Collectible pets menu"><figcaption>Pet album</figcaption></figure>
-<figure><img src="assets/tool-win.webp" alt="House pixel art after completing a level"><figcaption>Shape reveal</figcaption></figure>
-</div><span class="media-label">CAPTURED EARLIER BUILD</span></div>
+<figure><img src="assets/tool-world-concept.webp" alt="Tool Match map art direction"><figcaption>Map concept</figcaption></figure>
+<figure><img src="assets/tool-album-concept.webp" alt="Collectible pets menu concept"><figcaption>Pet album concept</figcaption></figure>
+<figure><img src="assets/tool-pixel-concept.webp" alt="Panda pixel art reveal concept"><figcaption>Reveal concept</figcaption></figure>
+</div><span class="media-label">PROJECT CONCEPT ART · NOT GAMEPLAY</span></div>
 </article>
 <article class="project stick">
 <div class="project-content">
 <div class="project-index">02 / 3D ARCADE</div><h3>Stack Ball 3D</h3><div class="tags"><span>UNITY</span><span>C#</span><span>3D</span><span>ANDROID</span></div>
 <p>Hold to smash colorful layers. Release before black hazards. Build a Fever streak while mastering timing, and test that judgment against simulated opponents in Ghost Race.</p>
 <ul><li><b>01</b> Hold-and-release risk / reward</li><li><b>02</b> Fever state and Ghost Race mode</li><li><b>03</b> Sunset art direction and ball customization</li></ul>
-<a class="textlink" href="assets/stick-gameplay.mp4" download>Download prototype gameplay <span>↗</span></a>
+<a class="textlink system-link" href="#systems" data-system="smash">Try the smash state sketch <span>↗</span></a>
 </div>
 <div class="project-media stick-media"><div class="stick-grid">
 <figure class="stick-art"><img src="assets/stick-keyart.webp" alt="Flaming basketball descending onto rainbow stack — promotional concept artwork"><figcaption>Concept key art</figcaption></figure>
-<figure class="stick-phone"><video controls muted loop preload="metadata" playsinline poster="assets/stick-play.webp" src="assets/stick-gameplay.mp4" aria-label="Early Stack Ball gameplay prototype recording"></video><figcaption>Early Unity prototype</figcaption></figure>
-</div><span class="media-label">CONCEPT + CAPTURED PROTOTYPE</span></div>
+<figure class="stick-phone"><img src="assets/stick-menu.webp" alt="Sunset arcade menu concept"><figcaption>Sunset menu concept</figcaption></figure>
+</div><span class="media-label">PROJECT CONCEPT ART · NOT GAMEPLAY</span></div>
 </article>
 </section>
 <section id="systems" class="section wrap">
@@ -64,13 +74,18 @@
 <div class="engineering">
 <div class="code-card"><div class="tabs" role="group" aria-label="Code examples"><button class="tab active" data-tab="match" aria-pressed="true">Match rules</button><button class="tab" data-tab="smash" aria-pressed="false">Smash state</button></div>
 <div class="editor-bar"><span><i></i><i></i><i></i></span><span id="filename">PathRule.cs</span><span>C#</span></div>
-<pre id="code" tabindex="0"></pre><div class="code-foot">ILLUSTRATIVE EXAMPLE · NOT EXTRACTED PROJECT SOURCE</div></div>
+<pre id="code" tabindex="0"></pre><div class="editor-progress" aria-hidden="true"><span></span></div><div class="code-foot">ILLUSTRATIVE EXAMPLE · NOT EXTRACTED PROJECT SOURCE</div></div>
 <div class="demo-card"><div class="demo-head"><span class="eyebrow">INTERACTIVE CONCEPT</span><span class="live-pill">TRY IT</span></div>
 <div id="match-demo" class="demo-pane"><h3>Two-turn puzzle</h3><p>Select both matching tools. A route exceeding two turns is rejected.</p><div class="board-wrap"><div id="board" class="board" aria-label="Interactive two-turn practice board"></div><svg id="route" viewBox="0 0 240 240" aria-hidden="true"></svg></div><div class="demo-controls"><span id="match-status" role="status">Choose a tool</span><button id="reset-match">Reset</button></div></div>
 <div id="smash-demo" class="demo-pane" hidden><h3>Hold to smash</h3><p>Hold the button for one safe layer at a time. Release at the black layer to avoid a crash.</p><div class="towerwrap"><div id="ball" class="ball"></div><div id="tower" class="tower"></div></div><div class="demo-controls"><button class="hold" id="hold">Hold to smash</button><button id="reset-smash">Reset</button></div><div id="smash-status" role="status">Ready</div></div>
 </div></div>
 </section>
-<section id="about" class="section wrap about"><div><div class="eyebrow">04 / ABOUT ME</div><h2>Design. Build.<br>Refine<span>.</span></h2></div><div><p>I'm <b>istsheezy</b>, a Unity game developer focused on approachable mobile gameplay, expressive animation and responsive interaction.</p><div class="skill-list"><span>C# gameplay scripting</span><span>Unity UI &amp; DOTween</span><span>2D puzzle design</span><span>3D arcade mechanics</span><span>Game feel &amp; SFX</span><span>Android builds</span></div><a class="button outline" href="#work">Back to selected work ↑</a></div></section>
+<section class="section wrap process"><div class="section-heading"><div><div class="eyebrow">04 / ENGINEERING APPROACH</div><h2>From input<br>to intuition<span>.</span></h2></div><p>A practical development loop for better-feeling gameplay.</p></div><div class="process-track">
+<article><span>01</span><div class="process-icon">◎</div><h3>Prototype</h3><p>Define the core interaction before adding complexity.</p></article>
+<article><span>02</span><div class="process-icon">⌘</div><h3>Implement</h3><p>Separate validation, game state and presentation.</p></article>
+<article><span>03</span><div class="process-icon">✧</div><h3>Polish</h3><p>Connect animation, effects and sound to player actions.</p></article>
+<article><span>04</span><div class="process-icon">↻</div><h3>Playtest</h3><p>Check input clarity, edge cases and the real mobile experience.</p></article></div></section>
+<section id="about" class="section wrap about"><div><div class="eyebrow">05 / ABOUT ME</div><h2>Design. Build.<br>Refine<span>.</span></h2></div><div><p>I'm <b>istsheezy</b>, a Unity game developer focused on approachable mobile gameplay, expressive animation and responsive interaction.</p><div class="skill-list"><span>C# gameplay scripting</span><span>Unity UI &amp; DOTween</span><span>2D puzzle design</span><span>3D arcade mechanics</span><span>Game feel &amp; SFX</span><span>Android builds</span></div><a class="button outline" href="#work">Back to selected work ↑</a></div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#"><span class="mark">i<span>.</span></span>istsheezy<span class="dot">.</span></a><span>UNITY GAME DEVELOPMENT PORTFOLIO</span><a href="#main">BACK TO TOP ↑</a></footer>
 <script src="app.js"></script>

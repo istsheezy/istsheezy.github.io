@@ -57,3 +57,28 @@ function startHold(){if(interval||failed||!layers.length)return;step();if(!faile
 function stopHold(){clearInterval(interval);interval=null;ball.classList.remove('bounce')}
 function bounceHazard(){if(!failed&&layers[0]==='#222b38'){layers.shift();drawTower();smashStatus.textContent='Released safely; next layer ready';}}
 hold.addEventListener('pointerdown',e=>{e.preventDefault();hold.setPointerCapture(e.pointerId);startHold()});hold.addEventListener('pointerup',()=>{stopHold();bounceHazard()});hold.addEventListener('pointercancel',stopHold);hold.addEventListener('keydown',e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();if(!e.repeat)startHold()}});hold.addEventListener('keyup',e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();stopHold();bounceHazard()}});hold.addEventListener('blur',stopHold);window.addEventListener('blur',stopHold);document.querySelector('#reset-smash').addEventListener('click',resetTower);resetTower();
+// Progressive visual enhancements. All content remains visible without them.
+const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+const term=document.querySelector('#term-phrase');
+if(term&&!reduceMotion.matches){
+ const phrases=['Build responsive systems.','Validate every connection.','Make each input feel good.','Prototype → Playtest → Polish.'];
+ let phrase=0,letter=phrases[0].length,deleting=true;
+ function type(){if(reduceMotion.matches){term.textContent=phrases[0];return}let value=phrases[phrase];term.textContent=value.slice(0,letter);if(deleting){letter--;if(letter<0){phrase=(phrase+1)%phrases.length;letter=0;deleting=false;setTimeout(type,250);return}}else{letter++;if(letter>value.length){letter=value.length;deleting=true;setTimeout(type,2200);return}}setTimeout(type,deleting?34:55)}
+ setTimeout(type,2400);
+}
+const motion=document.querySelector('.motion-reel'),motionToggle=document.querySelector('#motion-toggle');
+motionToggle.addEventListener('click',()=>{const paused=motion.classList.toggle('motion-paused');motionToggle.textContent=paused?'Resume animation':'Pause animation';motionToggle.setAttribute('aria-pressed',String(paused));});
+if(reduceMotion.matches){motion.classList.add('motion-paused');motionToggle.textContent='Motion reduced';motionToggle.disabled=true}
+document.querySelectorAll('.system-link').forEach(link=>link.addEventListener('click',()=>setTab(link.dataset.system)));
+function highlightCode(){
+ const box=document.querySelector('#code'),source=box.textContent,re=/(\/\/[^\n]*|\b(?:public|static|bool|int|void|if|return|for|false|true|new|Func|Vector2Int|IReadOnlyList|Mathf)\b|\b\d+\b)/g;
+ let last=0;for(const m of source.matchAll(re)){box.append();let i=m.index;let span=document.createElement('span');span.className=m[0].startsWith('//')?'code-comment':/^\d/.test(m[0])?'code-num':'code-k';span.textContent=m[0];if(!last)box.replaceChildren();box.append(document.createTextNode(source.slice(last,i)),span);last=i+m[0].length}if(last)box.append(document.createTextNode(source.slice(last)));
+ const progress=document.querySelector('.editor-progress span');progress.style.animation='none';progress.offsetWidth;progress.style.animation='';
+}
+highlightCode();
+tabs.forEach(t=>t.addEventListener('click',highlightCode));
+document.querySelectorAll('.system-link').forEach(link=>link.addEventListener('click',highlightCode));
+if('IntersectionObserver' in window&&!reduceMotion.matches){
+ const items=document.querySelectorAll('.section-heading,.project,.engineering,.process-track article,.about>div');const ob=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');ob.unobserve(entry.target)}}),{threshold:.06});
+ items.forEach(el=>{const rect=el.getBoundingClientRect();if(rect.top>window.innerHeight+35){el.classList.add('js-reveal');ob.observe(el)}});
+}
