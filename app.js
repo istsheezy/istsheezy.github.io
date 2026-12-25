@@ -128,3 +128,14 @@ feverJump.addEventListener('click',()=>{
  };
  if(stackBallVideo.readyState>=1)start();else{stackBallVideo.addEventListener('loadedmetadata',start,{once:true});stackBallVideo.load()}
 });
+// Both Unity gameplay recordings are directly playable in their project cards.
+const toolJump=document.querySelector('#toolmatch-jump'),toolVideo=document.querySelector('#toolmatch-video');
+toolJump.addEventListener('click',()=>{
+ toolVideo.scrollIntoView({behavior:reduceMotion.matches?'auto':'smooth',block:'center'});
+ toolVideo.focus({preventScroll:true});
+ toolVideo.play().catch(()=>{});
+});
+const portfolioVideos=Array.from(document.querySelectorAll('video'));
+portfolioVideos.forEach(video=>video.addEventListener('play',()=>{
+ portfolioVideos.forEach(other=>{if(other!==video&&!other.paused)other.pause()});
+}));
