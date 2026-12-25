@@ -36,3 +36,35 @@
 .tool .project-content{padding-block:34px}.tool .project-media{min-height:500px}
 @media(max-width:900px){.tool .project-media{min-height:auto}.tool-grid{grid-template-columns:1fr .75fr;max-width:550px}.tool-concepts{max-width:175px}}
 @media(max-width:600px){.tool-grid{gap:9px;grid-template-columns:1.1fr .9fr}.tool-concepts{gap:9px}.tool-concepts img{max-height:140px}.tool .project-content{padding-block:24px}.tool-phone video{border-radius:8px}}
+/* V5 — academic and professional credentials */
+.fyp .project-index{color:#ffcf7d}.fyp .project-media{background:radial-gradient(ellipse at center,#74633855,transparent 76%),#20252f;min-height:500px}
+.fyp .award-preview{width:100%;max-width:330px;margin:0;align-self:center}
+.award-preview img{width:100%;max-height:460px;object-fit:contain;display:block;border:1px solid #ad995e;border-radius:12px;background:#111821}
+.award-tag{display:flex;align-items:center;gap:13px;background:#302b22;border:1px solid #6c583c;border-radius:8px;padding:12px 14px;margin:22px 0 5px}
+.award-tag>span{font-size:28px;color:#ffd583}.award-tag b{font-size:15px;color:#ffe0a1;display:block}.award-tag small{font-size:11px;color:#c7bca6;display:block}
+.career-grid{display:grid;grid-template-columns:1.17fr .83fr;gap:20px;margin-bottom:24px}
+.career-card,.recognition-card{border:1px solid #394956;background:linear-gradient(145deg,#1b2530,#131a23);border-radius:12px;padding:30px;overflow:hidden}
+.career-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:#98c1c5;font:600 10px ui-monospace,monospace;letter-spacing:.06em}
+.career-label{margin-right:auto;color:var(--lime);font-size:11px}
+.career-icon{width:48px;height:48px;display:grid;place-items:center;margin:20px 0 17px;background:#273d39;border:1px solid #486353;border-radius:12px;color:var(--lime);font-size:28px}
+.career-card h3,.recognition-card h3{font-size:clamp(27px,3.2vw,44px);margin:0 0 12px;letter-spacing:-.04em}
+.career-org{font-size:19px!important;color:#e8f4ef!important;font-weight:700;margin:0 0 10px!important}
+.career-card p,.recognition-content>p{font-size:15px;color:var(--muted);line-height:1.65}
+.career-bullets{margin:19px 0 23px;padding-left:18px;color:#b9c8d4;font-size:14px;line-height:1.6}
+.career-bullets li{padding:4px 0}.career-bullets li::marker{color:var(--lime)}
+.privacy-note{font-size:11px!important;color:#91a4b6!important}
+.education-card{background:radial-gradient(ellipse at 75% 30%,#1e51483b,transparent 70%),#141c25}
+.education-score{display:grid;gap:0;border-top:1px solid #3c4b53;border-bottom:1px solid #3c4b53;padding:16px 0;margin:20px 0}
+.education-score>span{font:700 11px ui-monospace,monospace;color:var(--muted);letter-spacing:.13em}
+.education-score strong{font-size:clamp(55px,7vw,85px);color:var(--lime);font-weight:850;letter-spacing:-.06em;line-height:1.05}
+.recognition-card{display:grid;grid-template-columns:1fr minmax(230px,36%);gap:24px;align-items:center;background:radial-gradient(ellipse at 70% 25%,#85673839,transparent 75%),#171e27;border-color:#66583f}
+.recognition-content .eyebrow{color:#ffd07c;margin-bottom:20px}
+.recognition-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:25px 0}
+.recognition-stats>div{border:1px solid #66583f;padding:14px;border-radius:8px;background:#211f23}
+.recognition-stats strong{display:block;color:#ffd583;font-size:clamp(25px,3vw,36px);font-weight:800;line-height:1.15;letter-spacing:-.045em}
+.recognition-stats span{display:block;font-size:12px;color:#b8b6ba;margin-top:5px}
+.recognition-photo{margin:0;max-width:360px;width:100%;justify-self:center}.recognition-photo img{width:100%;max-height:475px;object-fit:contain;border:1px solid #ad995e;border-radius:10px;display:block;background:#131923}
+.recognition-photo figcaption{font:600 10px ui-monospace,monospace;line-height:1.5;color:var(--muted);margin-top:8px;text-align:center}
+@media(max-width:900px){.career-grid{grid-template-columns:1fr 1fr}.career-card,.recognition-card{padding:23px}.fyp .project-media{min-height:auto}}
+@media(max-width:650px){nav a[href="#about"],nav a[href="#systems"]{display:none}.career-grid,.recognition-card{grid-template-columns:1fr}.career-card,.recognition-card{padding:20px}.recognition-photo{max-width:290px}.recognition-stats{gap:8px}.recognition-stats>div{padding:11px}.fyp .award-preview{max-width:280px}.fyp .project-media{min-height:auto}.career-meta{font-size:9px}.career-label{font-size:10px}.recognition-content .eyebrow{font-size:10px}}
+@media(max-width:340px){.nav-inner nav{gap:6px!important}.nav-inner nav a[href="#work"]{display:none}}
